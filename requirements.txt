@@ -1,0 +1,8 @@
+﻿opencv-python
+torch
+torchvision
+transformers
+Pillow
+requests
+ultralytics
+huggingface_hub
